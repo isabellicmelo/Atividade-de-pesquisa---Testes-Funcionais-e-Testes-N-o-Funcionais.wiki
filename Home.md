@@ -4,11 +4,13 @@ Alunos: Lucas Forli Cardoso e Isabelli Cunha de Melo
 No processo de desenvolvimento de sistemas, garantir a qualidade do software entregue ao usuário final é uma etapa essencial. Para isso, são utilizadas diversas técnicas de teste que têm como objetivo identificar falhas, validar funcionalidades e assegurar que o sistema atenda tanto às necessidades funcionais quanto aos requisitos de qualidade esperados. Dentro desse contexto, destacam-se duas grandes categorias de teste: os testes funcionais e os testes não funcionais.
 Os testes funcionais verificam se o sistema realiza corretamente as funções para as quais foi projetado, enquanto os testes não funcionais avaliam características como desempenho, segurança, usabilidade e demais atributos de qualidade que não estão diretamente relacionados a uma função específica, mas que impactam diretamente na experiência do usuário e na confiabilidade do sistema.
 O presente trabalho tem como objetivo apresentar os principais conceitos relacionados a essas duas categorias de teste, destacando suas definições, objetivos, características, exemplos e tipos, de modo a evidenciar a importância da aplicação conjunta dessas práticas dentro do desenvolvimento de sistemas.
+
  
 2.Conceito de Teste de Software
 O teste de software pode ser definido como o processo de avaliação de um sistema ou de seus componentes com o objetivo de verificar se os requisitos especificados estão sendo atendidos, além de identificar possíveis falhas, defeitos ou comportamentos inesperados antes que o sistema seja disponibilizado para o usuário final.
 Esse processo é fundamental dentro da engenharia de software, pois contribui para a redução de custos com correções tardias, aumenta a confiabilidade do sistema e melhora a experiência do usuário. De maneira geral, o teste de software pode ser dividido em duas grandes frentes: os testes funcionais, voltados à verificação do comportamento do sistema, e os testes não funcionais, voltados à avaliação de atributos de qualidade, como desempenho e segurança.
 Além dessa divisão, os testes também podem ser classificados de acordo com o nível em que são aplicados durante o ciclo de desenvolvimento, como testes de unidade, de integração, de sistema e de aceitação, os quais serão detalhados ao longo deste trabalho.
+
  
 3.Testes Funcionais
 3.1 O que são Testes Funcionais
@@ -36,6 +38,7 @@ Entre os principais tipos de testes funcionais que podem ser utilizados no desen
 •	Teste de Aceitação: realizado geralmente pelo cliente ou usuário final, verifica se o sistema atende aos requisitos de negócio antes da entrega;
 •	Teste de Regressão: garante que novas alterações no sistema não afetem funcionalidades que já estavam funcionando corretamente;
 •	Teste de Fumaça (Smoke Test): verificação rápida e superficial para confirmar se as principais funcionalidades do sistema estão operando antes de testes mais aprofundados.
+
  
 4.Testes Não Funcionais
 4.1 O que são Testes Não Funcionais
@@ -69,10 +72,12 @@ Confiabilidade
 Avalia a capacidade do sistema de operar sem falhas durante um período determinado, mantendo a consistência dos dados e a estabilidade das funcionalidades.
 Escalabilidade
 Mede a capacidade do sistema de suportar o crescimento no número de usuários, na quantidade de dados processados ou na demanda de acessos, sem perda significativa de desempenho.
+
  
 5.Conclusão
 A partir do exposto, é possível concluir que os testes funcionais e os testes não funcionais desempenham papéis complementares dentro do processo de desenvolvimento de sistemas. Enquanto os testes funcionais garantem que o sistema execute corretamente as funcionalidades para as quais foi projetado, os testes não funcionais asseguram que o sistema apresente qualidade em aspectos como desempenho, segurança, usabilidade, compatibilidade, confiabilidade e escalabilidade.
 A aplicação conjunta dessas duas categorias de teste é essencial para a entrega de sistemas confiáveis, seguros e capazes de proporcionar uma boa experiência ao usuário final. Dessa forma, entende-se que negligenciar qualquer uma dessas frentes pode comprometer significativamente a qualidade do produto final, reforçando a importância do planejamento e da execução adequada de testes ao longo de todo o ciclo de desenvolvimento de software.
+
  
 REFERÊNCIAS
 https://www-virtuosoqa-com.translate.goog/post/functional-vs-non-functional-testing?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc
